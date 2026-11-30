@@ -1,0 +1,1 @@
+export { SearchLabel } from "./SearchLabel";
