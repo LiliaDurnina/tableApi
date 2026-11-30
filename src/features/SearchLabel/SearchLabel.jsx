@@ -1,8 +1,11 @@
 import "react";
-import { useSelector } from "react-redux";
+
+import { nameStore } from "../../entities/users/model";
+import { useStore } from "../../shared/customStore";
 
 export const SearchLabel = () => {
-  const { filterName } = useSelector((state) => state.filter);
+  const name = useStore(nameStore);
+  /*  const { filterName } = useSelector((state) => state.filter); */
   console.log("SearchLabel render");
-  return <div>Поиск по {filterName}</div>;
+  return <div>Поиск по {name}</div>;
 };

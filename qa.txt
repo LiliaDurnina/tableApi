@@ -1,0 +1,7 @@
+fiber
+dispatchSetState(fiber, queue, action) {
+			if (typeof arguments[3] === "function") 
+            error("State updates from the useState() 
+            and useReducer() Hooks don't support the second callback argument. To exec…
+
+отписаться от store? UseEffect в useStore? 

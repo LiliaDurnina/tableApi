@@ -1,18 +1,17 @@
 import { useCallback, useMemo, useState } from "react";
-import { useDispatch, useSelector } from "react-redux";
-import { filterSlice } from "../../redux/slices";
+import { changeNameEvent } from "../../entities/users/model";
 import { mydebounce } from "../../shared/libs";
 import { Input } from "../../shared/ui/Input";
 import { ButtonClear } from "../ButtonClear";
 import cls from "./SearchPanel.module.css";
 
 export const SearchPanel = () => {
-  const { filterName } = useSelector((state) => state.filter);
-  const { setFilterName } = filterSlice.actions;
-  const dispatch = useDispatch();
+  /* const { filterName } = useSelector((state) => state.filter);
+  const { setFilterName } = filterSlice.actions; */
+  /*  const dispatch = useDispatch(); */
+
   console.log("SearchPanel render");
-  const debounceUserName = useMemo(() => mydebounce((value) => dispatch(setFilterName(value)), 1000), [dispatch, setFilterName]);
-  console.log(filterName);
+  const debounceUserName = useMemo(() => mydebounce((value) => changeNameEvent(value), 1000), []);
 
   const [userName, setUserName] = useState("");
   function handleName(name) {

@@ -9,6 +9,7 @@ import { UserTable } from "../uiTable/UserTable";
 export const TableContent = () => {
   console.log("TableContent render888", "5");
   const dispatch = useDispatch();
+  //кастомный хук под загрузку
   useEffect(() => {
     dispatch(fetchUsers());
   }, [dispatch]);
@@ -35,4 +36,3 @@ export const TableContent = () => {
     </>
   );
 };
-/*  <LoadMoreButton /> */
