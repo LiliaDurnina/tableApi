@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    
+    "paths":{
+        "@/*":["./src/"]
+    },
+
+
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    "strict": true, //строгая проверка типов в TypeScript-файла
+    "allowJs": true,//работать с Js файлами
+    "checkJs": false  //пока не проверяет JavaScript-файлы на ошибки типов
+  },
+  "include": ["src"]
+}
