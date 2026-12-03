@@ -6,7 +6,6 @@ import cls from "./UserToolTip.module.css";
 export const UserToolTip = ({ person }: { person: User }) => {
   const [isToolTip, setToolTip] = useState(false);
   const refSetTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
-  //console.log(users);
 
   function onMouseEnterHandler() {
     refSetTimeout.current = setTimeout(() => {

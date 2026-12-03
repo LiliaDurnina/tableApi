@@ -1,20 +1,15 @@
-import { useEffect } from "react";
 import { LoadMoreButton } from "../../../features/LoadMoreButton";
 import { SearchLabel } from "../../../features/SearchLabel";
-import { fetchUsers } from "../../../redux/api/userApi";
-import { useAppDispatch, useAppSelector } from "../../../redux/hooks";
+import { useAppSelector } from "../../../redux/hooks";
+import { useFetchUsers } from "../hooks";
 import { UserTable } from "../uiTable/UserTable";
 
 export const TableContent = () => {
-  const dispatch = useAppDispatch();
   //кастомный хук под загрузку
-  useEffect(() => {
-    dispatch(fetchUsers({ page: 1 }));
-  }, [dispatch]);
+  useFetchUsers();
 
   const { loading, error, users } = useAppSelector((state) => state.users);
 
-  /* const { isLoading, isError } = useUsersState(); */
   if (loading && users.length === 0) {
     return <div>Загрузка...</div>;
   }

@@ -6,10 +6,6 @@ import { ButtonClear } from "../ButtonClear";
 import cls from "./SearchPanel.module.css";
 
 export const SearchPanel = () => {
-  /* const { filterName } = useSelector((state) => state.filter);
-  const { setFilterName } = filterSlice.actions; */
-  /*  const dispatch = useDispatch(); */
-
   const debounceUserName = useMemo(() => mydebounce((value) => changeNameEvent(value), 1000), []);
 
   const [userName, setUserName] = useState("");
